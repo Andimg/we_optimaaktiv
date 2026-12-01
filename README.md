@@ -23,3 +23,6 @@ Direct links:
 > [!NOTE]
 >***100 % Erdgas:*** Das Gas besteht zu 100 % aus Erdgas.\
 >***Biogas-Anteil:*** Das Gas besteht aus 95 % Erdgas sowie 5 % Biogas. Den Biogas-Anteil gibt es für einen kleinen Aufpreis im Vergleich zu 100 % Erdgas.
+
+> [!IMPORTANT]
+> Starting December 2026 the option for "Biogas-Anteil" is not available any more.
